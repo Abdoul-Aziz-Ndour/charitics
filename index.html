@@ -58,47 +58,24 @@ ul{list-style:none}
 .nac{display:flex;align-items:center;gap:14px}
 .bts{background:none;border:none;color:rgba(255,255,255,.75);cursor:pointer;display:flex;align-items:center}
 .bts:hover{color:var(--or)}
-/* Hamburger button orange */
-.hbg-btn{
-  display:none;
-  align-items:center;justify-content:center;
-  width:48px;height:48px;
-  background:var(--or);border:none;border-radius:14px;
-  cursor:pointer;gap:5px;flex-direction:column;
-  flex-shrink:0;
-}
+.hbg-btn{display:none;align-items:center;justify-content:center;width:48px;height:48px;background:var(--or);border:none;border-radius:14px;cursor:pointer;gap:5px;flex-direction:column;flex-shrink:0}
 .hbg-btn span{display:block;width:20px;height:2px;background:#fff;border-radius:2px}
 @media(max-width:991px){
   .hbg-btn{display:flex}
   .nac .bto{display:none}
   .bts{display:none}
 }
-.mob-menu{
-  position:fixed;top:0;left:0;width:100%;max-width:420px;height:100vh;
-  background:#fff;z-index:500;
-  transform:translateX(-100%);transition:transform .35s cubic-bezier(.25,.46,.45,.94);
-  display:flex;flex-direction:column;overflow-y:auto;
-}
+.mob-menu{position:fixed;top:0;left:0;width:100%;max-width:420px;height:100vh;background:#fff;z-index:500;transform:translateX(-100%);transition:transform .35s cubic-bezier(.25,.46,.45,.94);display:flex;flex-direction:column;overflow-y:auto}
 .mob-menu.open{transform:translateX(0)}
-.mob-overlay{
-  position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:499;
-  opacity:0;pointer-events:none;transition:opacity .35s;
-}
+.mob-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:499;opacity:0;pointer-events:none;transition:opacity .35s}
 .mob-overlay.open{opacity:1;pointer-events:auto}
-.mob-head{
-  display:flex;justify-content:space-between;align-items:center;
-  padding:20px 24px;border-bottom:1px solid #e5e7eb;
-}
+.mob-head{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid #e5e7eb}
 .mob-logo{font-family:'Nunito',sans-serif;font-weight:900;font-size:1.3rem;color:var(--dk);display:flex;align-items:center;gap:6px}
 .mob-close{width:40px;height:40px;border:none;background:none;font-size:1.4rem;cursor:pointer;color:var(--dk);display:flex;align-items:center;justify-content:center;border-radius:8px}
 .mob-close:hover{background:#f3f4f6}
 .mob-nav{flex:1;padding:8px 0}
 .mob-item{border-bottom:1px solid #f3f4f6}
-.mob-link{
-  display:flex;justify-content:space-between;align-items:center;
-  padding:16px 24px;font-size:.95rem;font-weight:600;color:var(--dk);
-  cursor:pointer;transition:color .2s;
-}
+.mob-link{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;font-size:.95rem;font-weight:600;color:var(--dk);cursor:pointer;transition:color .2s}
 .mob-link:hover{color:var(--or)}
 .mob-link .chv{font-size:.75rem;transition:transform .25s}
 .mob-item.open .mob-link .chv{transform:rotate(180deg)}
@@ -111,7 +88,6 @@ ul{list-style:none}
 .mob-social{display:flex;gap:12px}
 .mob-social a{width:44px;height:44px;border-radius:50%;border:1.5px solid #d1d5db;display:flex;align-items:center;justify-content:center;color:var(--dk);font-size:.85rem;transition:all .2s}
 .mob-social a:hover{background:var(--or);border-color:var(--or);color:#fff}
-
 
 /* HERO */
 .hero{position:relative;background:var(--dk);min-height:100vh;overflow:hidden;display:flex;align-items:center}
@@ -131,18 +107,7 @@ ul{list-style:none}
 .hac .av{border-color:var(--dk)}
 @media(max-width:900px){
   .hri,.hha,.hwb{display:none !important}
-  .hic{
-    display:block !important;
-    position:relative !important;
-    top:auto !important;right:auto !important;
-    transform:none !important;
-    width:100% !important;
-    aspect-ratio:4/3;
-    border-radius:0 !important;
-    box-shadow:none !important;
-    overflow:hidden;
-    order:-1;
-  }
+  .hic{display:block !important;position:relative !important;top:auto !important;right:auto !important;transform:none !important;width:100% !important;aspect-ratio:4/3;border-radius:0 !important;box-shadow:none !important;overflow:hidden;order:-1}
   .hic img{width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:0}
   .hero{flex-direction:column;align-items:stretch;min-height:auto}
   .hcw{min-height:auto}
@@ -150,14 +115,12 @@ ul{list-style:none}
   .hti{font-size:2rem}
   .hac{gap:16px}
 }
-/* MOBILE NAVBAR - hamburger à côté du logo */
 @media(max-width:991px){
   .nav{flex-direction:row;align-items:center;padding:0;background:var(--dk)}
   .nlo{border-radius:0 0 28px 28px;padding:14px 22px 22px;font-size:1.2rem}
   .nri{padding:16px 20px;justify-content:flex-end}
   .hbg-btn{width:52px;height:52px;border-radius:16px}
 }
-/* HERO MOBILE */
 @media(max-width:768px){
   .hcw{min-height:auto}
   .hco{padding-top:100px;padding-bottom:60px;max-width:100%}
@@ -165,11 +128,10 @@ ul{list-style:none}
   .hac{gap:16px}
   .hero{min-height:auto}
 }
-
-/* Desktop: hic repositionné en absolu dans hero */
 @media(min-width:901px){
   .hic{position:absolute;top:50%;right:-30px;transform:translateY(-52%);width:min(500px,88%);aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 6px var(--or),0 0 0 14px rgba(242,101,34,.15),0 20px 80px rgba(0,0,0,.4);z-index:3}
 }
+
 .about{background:#fff;overflow:hidden}
 .abi{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:20px 0}
 @media(max-width:900px){.abi{grid-template-columns:1fr;gap:48px}}
@@ -215,7 +177,8 @@ ul{list-style:none}
 .don-nb{width:52px;height:52px;border-radius:50%;border:2px solid #d1d5db;background:#fff;color:var(--dk);font-size:1.3rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s;box-shadow:0 2px 12px rgba(0,0,0,.08)}
 .don-nb:hover{border-color:var(--or);color:var(--or);box-shadow:0 4px 20px rgba(242,101,34,.25)}
 .dst{position:relative;overflow:hidden;margin-bottom:0}
-.dtr{display:flex;gap:20px;transition:transform .5s cubic-bezier(.25,.46,.45,.94)}.dca{flex:0 0 calc(25% - 15px);background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 2px 20px rgba(0,0,0,.06);transition:transform .3s,box-shadow .3s}
+.dtr{display:flex;gap:20px;transition:transform .5s cubic-bezier(.25,.46,.45,.94)}
+.dca{flex:0 0 calc(25% - 15px);background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 2px 20px rgba(0,0,0,.06);transition:transform .3s,box-shadow .3s}
 .dca:hover{transform:translateY(-5px);box-shadow:0 12px 40px rgba(0,0,0,.12)}
 @media(max-width:1100px){.dca{flex:0 0 calc(33.333% - 14px)}}
 @media(max-width:700px){.dca{flex:0 0 calc(50% - 10px)}}
@@ -225,7 +188,6 @@ ul{list-style:none}
 .dca:hover .ciw img{transform:scale(1.05)}
 .ctg{position:absolute;top:12px;left:12px;background:var(--or);color:#fff;padding:5px 14px;border-radius:50px;font-size:.72rem;font-weight:700}
 .cbo{padding:14px 16px 18px}
-/* Barre slider style */
 .cslider{position:relative;height:18px;margin:10px 0 8px}
 .cslider-track{position:absolute;top:50%;transform:translateY(-50%);left:0;right:0;height:4px;background:#e5e7eb;border-radius:4px}
 .cslider-fill{height:100%;background:var(--or);border-radius:4px;position:relative}
@@ -235,19 +197,19 @@ ul{list-style:none}
 .cpi strong{color:var(--dk);font-weight:600}
 .cti{font-family:'Nunito',sans-serif;font-weight:800;font-size:.95rem;color:var(--dk);line-height:1.4;margin-bottom:10px;padding-top:6px;border-top:1px solid #f3f4f6}
 .cti a:hover{color:var(--or)}
-.cds{font-size:.8rem;color:var(--tx);margin-bottom:14px;line-height:1.6}
+.cds{font-size:.85rem;color:var(--tx);margin-bottom:14px;line-height:1.6}
+.don-btn{display:inline-flex;align-items:center;gap:10px;background:var(--dk);color:#fff;border-radius:10px;padding:13px 22px;font-family:'Nunito',sans-serif;font-weight:800;font-size:.9rem;border:none;cursor:pointer;transition:all .35s cubic-bezier(.25,.46,.45,.94);text-decoration:none;justify-content:space-between;width:100%;margin-top:8px}
+.dca:hover .don-btn{background:var(--or);border-radius:50px;justify-content:center}
+.don-arr{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;transition:all .35s}
 .sdots{display:flex;justify-content:center;gap:8px;margin-top:24px}
-.sdot{width:10px;height:10px;border-radius:50%;background:#d1d5db;border:none;cursor:pointer;padding:0;transition:all .3s}
 .sdot.on{background:var(--or);width:26px;border-radius:5px}
 
 /* DONATE BOX */
 .dfs-wrap{background:var(--or);border-radius:28px;padding:24px;margin-top:60px;position:relative;overflow:hidden;box-shadow:0 16px 60px rgba(242,101,34,.35)}
-/* Coeur décoratif en filigrane */
 .dfs-wrap::before{content:'♥';position:absolute;font-size:280px;color:rgba(255,255,255,.08);right:-20px;bottom:-60px;line-height:1;pointer-events:none}
 .dfw{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
 @media(max-width:900px){.dfw{grid-template-columns:1fr}}
-/* Côté gauche : carte sombre avec image */
-.dam{position:relative;padding:40px 36px;background:url('https://charitics.temptics.com/assets/img/donations-bg-img.jpg') center/cover no-repeat;overflow:hidden;border-radius:18px}
+.dam{position:relative;padding:40px 36px;background:url('https://charitics.temptics.com/assets/img/donate-form-bg.jpg') center/cover no-repeat;overflow:hidden;border-radius:18px}
 .dam::before{content:'';position:absolute;inset:0;background:rgba(14,18,32,.82);border-radius:18px}
 .dam>*{position:relative;z-index:1}
 .fla{font-family:'Nunito',sans-serif;font-weight:900;color:#fff;margin-bottom:22px;font-size:1.2rem;display:block}
@@ -256,12 +218,10 @@ ul{list-style:none}
 .ambt:hover,.ambt.active{background:var(--or);border-color:var(--or);color:#fff}
 .dam-row{display:flex;gap:12px;align-items:center}
 .dam-inp{flex:1;padding:14px 22px;border-radius:50px;border:none;background:#fff;color:var(--dk);font-size:.95rem;outline:none;font-weight:600}
-/* Côté droit : fond orange */
 .din{padding:40px 44px;position:relative;display:flex;flex-direction:column;justify-content:center}
 .din .sub{color:rgba(255,255,255,.9);margin-bottom:10px}
 .din .sub::before{content:'♥'}
 .din h3{font-family:'Nunito',sans-serif;font-weight:900;font-size:2rem;color:#fff;margin-bottom:32px;line-height:1.2}
-/* Slider style barre (comme les cartes donation) */
 .din-slider{position:relative;height:20px;margin-bottom:10px}
 .din-track{position:absolute;top:50%;transform:translateY(-50%);left:0;right:0;height:4px;background:rgba(255,255,255,.3);border-radius:4px}
 .din-fill{height:100%;background:#fff;border-radius:4px;width:64%;position:relative}
@@ -344,15 +304,12 @@ ul{list-style:none}
 .tcb h4{font-family:'Nunito',sans-serif;font-weight:800;font-size:1.05rem;color:var(--dk);margin-bottom:4px;transition:color .4s ease}
 .tcb span{font-size:.82rem;color:#9ca3af;transition:color .4s ease}
 
-/* TESTIMONIALS — boucle infinie */
+/* TESTIMONIALS */
 .tst{background:var(--lt)}
 .tst-wrap{overflow:hidden;margin-bottom:32px}
 .tsg{display:flex;gap:20px;width:max-content;animation:tstScroll 20s linear infinite}
-.tsg:hover{animation-play-state:paused}
-@keyframes tstScroll{
-  0%{transform:translateX(0)}
-  100%{transform:translateX(-50%)}
-}
+/* .tsg:hover{animation-play-state:paused} — SUPPRIMÉ */
+@keyframes tstScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .tsk{flex:0 0 300px;background:#fff;border-radius:16px;padding:24px;box-shadow:0 2px 16px rgba(0,0,0,.06)}
 @media(max-width:600px){.tsk{flex:0 0 260px}}
 .tss{color:#f59e0b;font-size:1.1rem;margin-bottom:14px;letter-spacing:2px}
@@ -395,20 +352,23 @@ ul{list-style:none}
 .brd{display:inline-flex;align-items:center;gap:6px;color:var(--or);font-weight:700;font-size:.82rem;padding:0 16px 16px;transition:gap .2s}
 .brd:hover{gap:12px}
 
-/* GALLERY */
+/* GALLERY — animation toujours active, pas de pause au survol */
 .gal{background:#fff;padding:50px 0;overflow:hidden}
 .gal-wrap{overflow:hidden;width:100%}
 .gtk{display:flex;gap:20px;width:max-content;animation:galScroll 22s linear infinite}
-.gtk:hover{animation-play-state:paused}
+/* .gtk:hover{animation-play-state:paused} ← SUPPRIMÉ : l'animation ne s'arrête plus jamais */
 @keyframes galScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-.gcc{width:155px;height:155px;border-radius:50%;overflow:hidden;flex-shrink:0;box-shadow:0 4px 20px rgba(0,0,0,.1);transition:transform .3s}
+.gcc{width:155px;height:155px;border-radius:50%;overflow:hidden;flex-shrink:0;box-shadow:0 4px 20px rgba(0,0,0,.1);transition:transform .3s;position:relative;cursor:pointer}
 .gcc:hover{transform:scale(1.06)}
 .gcc img{width:100%;height:100%;object-fit:cover}
+/* OVERLAY ORANGE AU SURVOL */
+.gcc-overlay{position:absolute;inset:0;border-radius:50%;background:rgba(242,101,34,.65);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s ease}
+.gcc:hover .gcc-overlay{opacity:1}
+.gcc-overlay svg{width:36px;height:36px;color:#fff;filter:drop-shadow(0 2px 4px rgba(0,0,0,.3))}
 
 /* FOOTER */
 .fcb{padding:0 48px}
 @media(max-width:768px){.fcb{padding:0 20px}}
-/* Barre orange arrondie en haut */
 .fbi{background:var(--or);border-radius:20px;display:grid;grid-template-columns:repeat(3,1fr);position:relative;z-index:10;box-shadow:0 8px 32px rgba(242,101,34,.35);margin-bottom:0}
 @media(max-width:768px){.fbi{grid-template-columns:1fr;border-radius:16px;margin-bottom:20px}}
 .fbi2{display:flex;align-items:center;gap:18px;padding:28px 36px;border-right:1px solid rgba(255,255,255,.2)}
@@ -417,33 +377,26 @@ ul{list-style:none}
 .fbi2 small{display:block;font-size:.72rem;color:rgba(255,255,255,.85);text-transform:uppercase;letter-spacing:.08em;margin-bottom:3px}
 .fbi2 strong{color:#fff;font-size:1rem;font-family:'Nunito',sans-serif;font-weight:800}
 .fbi2 strong a{color:#fff}
-/* Corps du footer */
 .ftr{background:var(--dk);color:rgba(255,255,255,.65);margin-top:-2px}
 .fma{padding:60px 0 40px}
 .fgr{display:grid;grid-template-columns:1.8fr 1fr 1.6fr 1.6fr;gap:48px}
 @media(max-width:900px){.fgr{grid-template-columns:repeat(2,1fr);gap:32px}}
 @media(max-width:600px){.fgr{grid-template-columns:1fr}}
-/* Logo */
 .flo{display:flex;align-items:center;gap:6px;font-family:'Nunito',sans-serif;font-weight:900;font-size:1.5rem;color:#fff;margin-bottom:16px}
-/* Titres colonnes avec underline orange */
 .fc h4{font-family:'Nunito',sans-serif;font-weight:800;font-size:1.05rem;color:#fff;margin-bottom:22px;padding-bottom:12px;border-bottom:3px solid var(--or);display:inline-block}
-/* Liens Quick Links avec >> */
 .fc ul{display:flex;flex-direction:column;gap:12px}
 .fc ul li a{font-size:.88rem;color:rgba(255,255,255,.6);display:flex;align-items:center;gap:8px;transition:color .2s}
 .fc ul li a::before{content:'\00BB\00BB';color:var(--or);font-size:.75rem}
 .fc ul li a:hover{color:var(--or)}
-/* Recent Posts */
 .rpo{display:flex;gap:14px;margin-bottom:18px;align-items:flex-start}
 .rpo img{width:70px;height:70px;border-radius:10px;object-fit:cover;flex-shrink:0}
 .rpo-info small{display:flex;align-items:center;gap:5px;font-size:.72rem;color:rgba(255,255,255,.45);margin-bottom:6px}
 .rpo a{font-size:.85rem;color:rgba(255,255,255,.75);line-height:1.4;font-weight:700}
 .rpo a:hover{color:var(--or)}
-/* Contact Us */
 .fct-line{display:flex;align-items:center;gap:10px;margin-bottom:12px;font-size:.88rem;color:rgba(255,255,255,.7)}
 .fct-line svg{flex-shrink:0;color:var(--or)}
 .fct-line a{color:rgba(255,255,255,.7)}
 .fct-line a:hover{color:var(--or)}
-/* Newsletter */
 .nws{display:flex;border-radius:10px;overflow:hidden;margin-top:18px;margin-bottom:12px;border:1.5px solid rgba(255,255,255,.15);background:rgba(255,255,255,.07)}
 .nws input{flex:1;padding:12px 16px;background:transparent;border:none;color:#fff;font-size:.85rem;outline:none}
 .nws input::placeholder{color:rgba(255,255,255,.35)}
@@ -451,11 +404,9 @@ ul{list-style:none}
 .nws button:hover{background:var(--or2)}
 .pck{font-size:.78rem;color:rgba(255,255,255,.45);display:flex;align-items:center;gap:8px;cursor:pointer}
 .pck a{color:var(--or);text-decoration:underline}
-/* Icônes sociales carrées arrondies */
 .fso{display:flex;gap:10px;margin-top:20px}
 .fso a{width:40px;height:40px;border:1.5px solid rgba(255,255,255,.2);border-radius:8px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.6);font-size:.82rem;font-weight:700;transition:all .2s}
 .fso a:hover{background:var(--or);border-color:var(--or);color:#fff}
-/* Barre bottom */
 .fbt{padding:20px 0;background:var(--or)}
 .fbi3{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:.85rem}
 .fli{display:flex;gap:24px}
@@ -470,13 +421,13 @@ ul{list-style:none}
 <a href="#" class="nlo"><span class="lh">&#9829;</span> Charitics</a>
 <div class="nri">
 <ul class="nme" id="nme">
-<li class="hd"><a href="#">Home <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#">Home 1</a></li><li><a href="#">Home 2</a></li></ul></li>
-<li><a href="#">About</a></li>
-<li class="hd"><a href="#">Pages <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#">Services</a></li><li><a href="#">Projects</a></li><li><a href="#">Team</a></li></ul></li>
-<li class="hd"><a href="#">Donation <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#">Listing</a></li><li><a href="#">Details</a></li></ul></li>
-<li class="hd"><a href="#">Event <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#">Events</a></li><li><a href="#">Details</a></li></ul></li>
-<li class="hd"><a href="#">Blog <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#">Blogs</a></li><li><a href="#">Details</a></li></ul></li>
-<li><a href="#">Contact</a></li>
+<li class="hd"><a href="#home">Home <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#home">Home 1</a></li><li><a href="#about">Home 2</a></li></ul></li>
+<li><a href="#about">About</a></li>
+<li class="hd"><a href="#team">Pages <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#volunteer">Services</a></li><li><a href="#donation">Services Details</a></li><li><a href="#team">Projects</a></li><li><a href="#Projet">Projet Details</a></li><li><a href="#team">Team</a></li><li><a href="#team-member">Team Member Details</a></li><li><a href="#Pricing Plans">Pricing Plans</a></li><li><a href="#FAQs">FAQs</a></li><li><a href="#404">404</a></li></ul></li>
+<li class="hd"><a href="#donation">Donation <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#donation">Donation Listing</a></li><li><a href="#donation">Donation Details</a></li></ul></li>
+<li class="hd"><a href="#event">Event <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#event">Events</a></li><li><a href="#event">Events Details</a></li></ul></li>
+<li class="hd"><a href="#blog">Blog <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#blog">Blogs</a></li><li><a href="#blog">Blogs Layout2</a></li><li><a href="#blog">Blogs Details</a></li></ul></li>
+<li><a href="#about">Contact</a></li>
 </ul>
 <div class="nac">
 <button class="bts"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
@@ -498,29 +449,29 @@ ul{list-style:none}
   <nav class="mob-nav">
     <div class="mob-item">
       <div class="mob-link" onclick="toggleMobItem(this)">Home <span class="chv">&#9662;</span></div>
-      <div class="mob-sub"><a href="#">Home 1</a><a href="#">Home 2</a></div>
+      <div class="mob-sub"><a href="#home" onclick="closeMobMenu()">Home 1</a><a href="#about" onclick="closeMobMenu()">Home 2</a></div>
     </div>
     <div class="mob-item">
-      <div class="mob-link">About</div>
+      <div class="mob-link" onclick="closeMobMenu();window.location.hash='about'">About</div>
     </div>
     <div class="mob-item">
       <div class="mob-link" onclick="toggleMobItem(this)">Pages <span class="chv">&#9662;</span></div>
-      <div class="mob-sub"><a href="#">Services</a><a href="#">Projects</a><a href="#">Team</a></div>
+      <div class="mob-sub"><a href="#volunteer" onclick="closeMobMenu()">Services</a><a href="#donation" onclick="closeMobMenu()">Projects</a><a href="#team" onclick="closeMobMenu()">Team</a></div>
     </div>
     <div class="mob-item">
       <div class="mob-link" onclick="toggleMobItem(this)">Donation <span class="chv">&#9662;</span></div>
-      <div class="mob-sub"><a href="#">Listing</a><a href="#">Details</a></div>
+      <div class="mob-sub"><a href="#donation" onclick="closeMobMenu()">Listing</a><a href="#donation" onclick="closeMobMenu()">Details</a></div>
     </div>
     <div class="mob-item">
       <div class="mob-link" onclick="toggleMobItem(this)">Event <span class="chv">&#9662;</span></div>
-      <div class="mob-sub"><a href="#">Events</a><a href="#">Details</a></div>
+      <div class="mob-sub"><a href="#event" onclick="closeMobMenu()">Events</a><a href="#event" onclick="closeMobMenu()">Details</a></div>
     </div>
     <div class="mob-item">
       <div class="mob-link" onclick="toggleMobItem(this)">Blog <span class="chv">&#9662;</span></div>
-      <div class="mob-sub"><a href="#">Blogs</a><a href="#">Details</a></div>
+      <div class="mob-sub"><a href="#blog" onclick="closeMobMenu()">Blogs</a><a href="#blog" onclick="closeMobMenu()">Details</a></div>
     </div>
     <div class="mob-item">
-      <div class="mob-link">Contact</div>
+      <div class="mob-link" onclick="closeMobMenu();window.location.hash='about'">Contact</div>
     </div>
   </nav>
   <div class="mob-footer">
@@ -534,30 +485,9 @@ ul{list-style:none}
   </div>
 </div>
 
-<script>
-function openMobMenu(){
-  document.getElementById('mobMenu').classList.add('open');
-  document.getElementById('mobOverlay').classList.add('open');
-  document.body.style.overflow='hidden';
-}
-function closeMobMenu(){
-  document.getElementById('mobMenu').classList.remove('open');
-  document.getElementById('mobOverlay').classList.remove('open');
-  document.body.style.overflow='';
-}
-function toggleMobItem(el){
-  var item=el.parentElement;
-  var isOpen=item.classList.contains('open');
-  document.querySelectorAll('.mob-item').forEach(function(i){i.classList.remove('open');});
-  if(!isOpen)item.classList.add('open');
-}
-</script>
-
 <!-- HERO -->
-<section class="hero">
-<div class="hri">
-<div class="hwb"></div>
-</div>
+<section class="hero" id="home">
+<div class="hri"><div class="hwb"></div></div>
 <div class="hic" id="heroImg"><img src="https://charitics.temptics.com/assets/img/banner-img.png" alt=""/></div>
 <div class="hha">
 <svg viewBox="0 0 700 260" fill="none" preserveAspectRatio="xMinYMax meet">
@@ -584,7 +514,7 @@ function toggleMobItem(el){
 </section>
 
 <!-- ABOUT -->
-<section class="about sec">
+<section class="about sec" id="about">
 <div class="ctr abi">
 <div class="ahw">
 <div class="psp"></div><div class="dc1"></div><div class="dc2"></div>
@@ -614,44 +544,31 @@ function toggleMobItem(el){
 </section>
 
 <!-- DONATIONS -->
-<section class="don">
+<section class="don" id="donation">
 <div class="ctr">
 <div class="don-hd">
-  <div class="don-hl">
-    <p class="sub">Help &amp; Donate us</p>
-    <h2 class="ttl" style="margin-bottom:0">Inspiring and Helping for Better Lifestyle</h2>
-  </div>
+  <div class="don-hl"><p class="sub">Help &amp; Donate us</p><h2 class="ttl" style="margin-bottom:0">Inspiring and Helping for Better Lifestyle</h2></div>
   <div class="don-hr">
     <div class="dba" style="background:rgba(27,32,48,.85);border-radius:50px;padding:10px 18px">
       <div class="ava"><div class="av av1"></div><div class="av av2"></div><div class="av av3"></div><div class="av avc">2M</div></div>
       <span class="dlb">Active donors</span>
     </div>
-    <div class="don-nav">
-      <button class="don-nb" onclick="slD(-1)">&#8592;</button>
-      <button class="don-nb" onclick="slD(1)">&#8594;</button>
-    </div>
+    <div class="don-nav"><button class="don-nb" onclick="slD(-1)">&#8592;</button><button class="don-nb" onclick="slD(1)">&#8594;</button></div>
   </div>
 </div>
 </div>
 <div class="ctr">
-<div class="dst" onmouseenter="dPause=true" onmouseleave="dPause=false">
+<div class="dst">
 <div class="dtr" id="dtr">
-
-<div class="dca"><div class="ciw"><img src="https://charitics.temptics.com/assets/img/donations-bg-img.jpg" alt=""/><span class="ctg">Foods</span></div><div class="cbo"><div class="cpct">55%</div><div class="cslider"><div class="cslider-track"><div class="cslider-fill" style="width:55%"><div class="cslider-thumb"></div></div></div></div><div class="cpi"><span>Raised : <strong>$25,000</strong></span><span>Goal : <strong>$30,000</strong></span></div><h3 class="cti"><a href="#">Lifes kills for Children in South African peoples</a></h3><p class="cds">We work together to make a lasting difference.</p><a href="#" class="bto sm"><span class="barr">&raquo;</span> Donate now</a></div></div>
-
-<div class="dca"><div class="ciw"><img src="https://charitics.temptics.com/assets/img/donation-4.jpg" alt=""/><span class="ctg">Foods</span></div><div class="cbo"><div class="cpct">95%</div><div class="cslider"><div class="cslider-track"><div class="cslider-fill" style="width:95%"><div class="cslider-thumb"></div></div></div></div><div class="cpi"><span>Raised : <strong>$25,000</strong></span><span>Goal : <strong>$30,000</strong></span></div><h3 class="cti"><a href="#">Lifes kills for Children in South African peoples</a></h3><p class="cds">We work together to make a lasting difference.</p><a href="#" class="bto sm"><span class="barr">&raquo;</span> Donate now</a></div></div>
-
-<div class="dca"><div class="ciw"><img src="https://charitics.temptics.com/assets/img/donation-3.jpg" alt=""/><span class="ctg">Foods</span></div><div class="cbo"><div class="cpct">50%</div><div class="cslider"><div class="cslider-track"><div class="cslider-fill" style="width:50%"><div class="cslider-thumb"></div></div></div></div><div class="cpi"><span>Raised : <strong>$25,000</strong></span><span>Goal : <strong>$30,000</strong></span></div><h3 class="cti"><a href="#">Lifes kills for Children in South African peoples</a></h3><p class="cds">We work together to make a lasting difference.</p><a href="#" class="bto sm"><span class="barr">&raquo;</span> Donate now</a></div></div>
-
-<div class="dca"><div class="ciw"><img src="https://charitics.temptics.com/assets/img/donation-2.jpg" alt=""/><span class="ctg">Foods</span></div><div class="cbo"><div class="cpct">64%</div><div class="cslider"><div class="cslider-track"><div class="cslider-fill" style="width:64%"><div class="cslider-thumb"></div></div></div></div><div class="cpi"><span>Raised : <strong>$25,000</strong></span><span>Goal : <strong>$30,000</strong></span></div><h3 class="cti"><a href="#">Lifes kills for Children in South African peoples</a></h3><p class="cds">We work together to make a lasting difference.</p><a href="#" class="bto sm"><span class="barr">&raquo;</span> Donate now</a></div></div>
-
-<div class="dca"><div class="ciw"><img src="https://charitics.temptics.com/assets/img/donations-bg-img.jpg" alt=""/><span class="ctg">Health</span></div><div class="cbo"><div class="cpct">72%</div><div class="cslider"><div class="cslider-track"><div class="cslider-fill" style="width:72%"><div class="cslider-thumb"></div></div></div></div><div class="cpi"><span>Raised : <strong>$18,000</strong></span><span>Goal : <strong>$25,000</strong></span></div><h3 class="cti"><a href="#">Lifes kills for Children in South African peoples</a></h3><p class="cds">We work together to make a lasting difference.</p><a href="#" class="bto sm"><span class="barr">&raquo;</span> Donate now</a></div></div>
-
+<div class="dca"><div class="ciw"><img src="https://charitics.temptics.com/assets/img/donations-bg-img.jpg" alt=""/><span class="ctg">Foods</span></div><div class="cbo"><div class="cpct">55%</div><div class="cslider"><div class="cslider-track"><div class="cslider-fill" style="width:55%"><div class="cslider-thumb"></div></div></div></div><div class="cpi"><span>Raised : <strong>$25,000</strong></span><span>Goal : <strong>$30,000</strong></span></div><h3 class="cti"><a href="#">Lifes kills for Children in South African peoples</a></h3><p class="cds">We work together to make a lasting difference, helping people. With kindness and hard work</p><a href="#" class="don-btn">Donate now <span class="don-arr">↗</span></a></div></div>
+<div class="dca"><div class="ciw"><img src="https://charitics.temptics.com/assets/img/donation-4.jpg" alt=""/><span class="ctg">Foods</span></div><div class="cbo"><div class="cpct">95%</div><div class="cslider"><div class="cslider-track"><div class="cslider-fill" style="width:95%"><div class="cslider-thumb"></div></div></div></div><div class="cpi"><span>Raised : <strong>$25,000</strong></span><span>Goal : <strong>$30,000</strong></span></div><h3 class="cti"><a href="#">Lifes kills for Children in South African peoples</a></h3><p class="cds">We work together to make a lasting difference, helping people. With kindness and hard work</p><a href="#" class="don-btn">Donate now <span class="don-arr">↗</span></a></div></div>
+<div class="dca"><div class="ciw"><img src="https://charitics.temptics.com/assets/img/donation-3.jpg" alt=""/><span class="ctg">Foods</span></div><div class="cbo"><div class="cpct">50%</div><div class="cslider"><div class="cslider-track"><div class="cslider-fill" style="width:50%"><div class="cslider-thumb"></div></div></div></div><div class="cpi"><span>Raised : <strong>$25,000</strong></span><span>Goal : <strong>$30,000</strong></span></div><h3 class="cti"><a href="#">Lifes kills for Children in South African peoples</a></h3><p class="cds">We work together to make a lasting difference, helping people. With kindness and hard work</p><a href="#" class="don-btn">Donate now <span class="don-arr">↗</span></a></div></div>
+<div class="dca"><div class="ciw"><img src="https://charitics.temptics.com/assets/img/donation-2.jpg" alt=""/><span class="ctg">Foods</span></div><div class="cbo"><div class="cpct">64%</div><div class="cslider"><div class="cslider-track"><div class="cslider-fill" style="width:64%"><div class="cslider-thumb"></div></div></div></div><div class="cpi"><span>Raised : <strong>$25,000</strong></span><span>Goal : <strong>$30,000</strong></span></div><h3 class="cti"><a href="#">Lifes kills for Children in South African peoples</a></h3><p class="cds">We work together to make a lasting difference, helping people. With kindness and hard work</p><a href="#" class="don-btn">Donate now <span class="don-arr">↗</span></a></div></div>
+<div class="dca"><div class="ciw"><img src="https://charitics.temptics.com/assets/img/donations-bg-img.jpg" alt=""/><span class="ctg">Health</span></div><div class="cbo"><div class="cpct">72%</div><div class="cslider"><div class="cslider-track"><div class="cslider-fill" style="width:72%"><div class="cslider-thumb"></div></div></div></div><div class="cpi"><span>Raised : <strong>$18,000</strong></span><span>Goal : <strong>$25,000</strong></span></div><h3 class="cti"><a href="#">Lifes kills for Children in South African peoples</a></h3><p class="cds">We work together to make a lasting difference, helping people. With kindness and hard work</p><a href="#" class="don-btn">Donate now <span class="don-arr">↗</span></a></div></div>
 </div>
 </div>
 <div class="sdots" id="dDots"></div>
 </div>
-
 
 <!-- DONATE BOX -->
 <div class="dfs-wrap">
@@ -684,41 +601,17 @@ function toggleMobItem(el){
 </section>
 
 <!-- STATS -->
-<section class="sts">
+<section class="sts" id="stats">
 <div class="ctr"><div class="stg">
-<div class="stc" onmouseenter="showStat(this)" onmouseleave="hideStat(this)" data-img="https://charitics.temptics.com/assets/img/gallery-item-1.png">
-  <div class="stc-bg"></div>
-  <div class="stc-inner">
-    <div class="sti"><svg width="44" height="44" fill="none" stroke="white" stroke-width="1.4" viewBox="0 0 64 64"><circle cx="20" cy="22" r="7"/><circle cx="44" cy="22" r="7"/><circle cx="32" cy="20" r="7"/><path d="M6 54c0-8 6-14 14-14h4"/><path d="M58 54c0-8-6-14-14-14h-4"/><path d="M18 54c0-8 6-14 14-14s14 6 14 14"/></svg></div>
-    <div class="stn">260+</div><div class="stl">Total Happy Children</div><span class="stc-dot"></span>
-  </div>
-</div>
-<div class="stc" onmouseenter="showStat(this)" onmouseleave="hideStat(this)" data-img="https://charitics.temptics.com/assets/img/gallery-item-2.png">
-  <div class="stc-bg"></div>
-  <div class="stc-inner">
-    <div class="sti"><svg width="44" height="44" fill="none" stroke="white" stroke-width="1.4" viewBox="0 0 64 64"><path d="M32 8L28 24H14L26 34L22 50L32 40L42 50L38 34L50 24H36Z"/><line x1="10" y1="10" x2="18" y2="18"/><line x1="54" y1="10" x2="46" y2="18"/></svg></div>
-    <div class="stn">110+</div><div class="stl">Total Our Volunteer</div><span class="stc-dot"></span>
-  </div>
-</div>
-<div class="stc" onmouseenter="showStat(this)" onmouseleave="hideStat(this)" data-img="https://charitics.temptics.com/assets/img/gallery-item-3.png">
-  <div class="stc-bg"></div>
-  <div class="stc-inner">
-    <div class="sti"><svg width="44" height="44" fill="none" stroke="white" stroke-width="1.4" viewBox="0 0 64 64"><rect x="8" y="24" width="48" height="34" rx="3"/><path d="M20 24v-6a12 12 0 0 1 24 0v6"/><circle cx="32" cy="38" r="4"/><line x1="32" y1="42" x2="32" y2="48"/></svg></div>
-    <div class="stn">190+</div><div class="stl">Our Products &amp; Gifts</div><span class="stc-dot"></span>
-  </div>
-</div>
-<div class="stc" onmouseenter="showStat(this)" onmouseleave="hideStat(this)" data-img="https://charitics.temptics.com/assets/img/gallery-item-4.png">
-  <div class="stc-bg"></div>
-  <div class="stc-inner">
-    <div class="sti"><svg width="44" height="44" fill="none" stroke="white" stroke-width="1.4" viewBox="0 0 64 64"><circle cx="22" cy="20" r="8"/><circle cx="42" cy="20" r="8"/><path d="M10 54c0-8 5-13 12-13"/><path d="M54 54c0-8-5-13-12-13"/><path d="M22 33c3 4 17 4 20 0"/><path d="M20 28L28 36L44 20"/></svg></div>
-    <div class="stn">560+</div><div class="stl">Worldwide Donor</div><span class="stc-dot"></span>
-  </div>
-</div>
+<div class="stc" onmouseenter="showStat(this)" onmouseleave="hideStat(this)" data-img="https://charitics.temptics.com/assets/img/gallery-item-1.png"><div class="stc-bg"></div><div class="stc-inner"><div class="sti"><svg width="44" height="44" fill="none" stroke="white" stroke-width="1.4" viewBox="0 0 64 64"><circle cx="20" cy="22" r="7"/><circle cx="44" cy="22" r="7"/><circle cx="32" cy="20" r="7"/><path d="M6 54c0-8 6-14 14-14h4"/><path d="M58 54c0-8-6-14-14-14h-4"/><path d="M18 54c0-8 6-14 14-14s14 6 14 14"/></svg></div><div class="stn">260+</div><div class="stl">Total Happy Children</div><span class="stc-dot"></span></div></div>
+<div class="stc" onmouseenter="showStat(this)" onmouseleave="hideStat(this)" data-img="https://charitics.temptics.com/assets/img/gallery-item-2.png"><div class="stc-bg"></div><div class="stc-inner"><div class="sti"><svg width="44" height="44" fill="none" stroke="white" stroke-width="1.4" viewBox="0 0 64 64"><path d="M32 8L28 24H14L26 34L22 50L32 40L42 50L38 34L50 24H36Z"/><line x1="10" y1="10" x2="18" y2="18"/><line x1="54" y1="10" x2="46" y2="18"/></svg></div><div class="stn">110+</div><div class="stl">Total Our Volunteer</div><span class="stc-dot"></span></div></div>
+<div class="stc" onmouseenter="showStat(this)" onmouseleave="hideStat(this)" data-img="https://charitics.temptics.com/assets/img/gallery-item-3.png"><div class="stc-bg"></div><div class="stc-inner"><div class="sti"><svg width="44" height="44" fill="none" stroke="white" stroke-width="1.4" viewBox="0 0 64 64"><rect x="8" y="24" width="48" height="34" rx="3"/><path d="M20 24v-6a12 12 0 0 1 24 0v6"/><circle cx="32" cy="38" r="4"/><line x1="32" y1="42" x2="32" y2="48"/></svg></div><div class="stn">190+</div><div class="stl">Our Products &amp; Gifts</div><span class="stc-dot"></span></div></div>
+<div class="stc" onmouseenter="showStat(this)" onmouseleave="hideStat(this)" data-img="https://charitics.temptics.com/assets/img/gallery-item-4.png"><div class="stc-bg"></div><div class="stc-inner"><div class="sti"><svg width="44" height="44" fill="none" stroke="white" stroke-width="1.4" viewBox="0 0 64 64"><circle cx="22" cy="20" r="8"/><circle cx="42" cy="20" r="8"/><path d="M10 54c0-8 5-13 12-13"/><path d="M54 54c0-8-5-13-12-13"/><path d="M22 33c3 4 17 4 20 0"/><path d="M20 28L28 36L44 20"/></svg></div><div class="stn">560+</div><div class="stl">Worldwide Donor</div><span class="stc-dot"></span></div></div>
 </div></div>
 </section>
 
 <!-- EVENTS -->
-<section class="evt">
+<section class="evt" id="event">
 <div class="eps"></div><div class="edr"></div>
 <div class="ctr">
 <div class="evh"><div><p class="sub" style="color:var(--or)">Upcoming Events</p><h2 class="ttl" style="color:#fff">Charitics Information Of Event Schedule</h2></div><a href="#" class="bto lg"><span class="barr">&raquo;</span> Explore More</a></div>
@@ -732,7 +625,7 @@ function toggleMobItem(el){
 </section>
 
 <!-- VOLUNTEER -->
-<section class="vol sec">
+<section class="vol sec" id="volunteer">
 <div class="ctr voi">
 <div class="viw"><div class="vbp"></div><div class="vim"><img src="https://charitics.temptics.com/assets/img/why-join.jpg" alt=""/></div></div>
 <div>
@@ -748,7 +641,7 @@ function toggleMobItem(el){
 </section>
 
 <!-- TEAM -->
-<section class="tem sec">
+<section class="tem sec" id="team">
 <div class="ctr">
 <div class="teh"><div><p class="sub">Our Team</p><h2 class="ttl">Skilled Legal Professionals Dedicated to You</h2></div><a href="#" class="bto lg"><span class="barr">&raquo;</span> Join With us</a></div>
 <div class="teg">
@@ -761,19 +654,15 @@ function toggleMobItem(el){
 </section>
 
 <!-- TESTIMONIALS -->
-<section class="tst sec">
-<div class="ctr">
-<div class="sh"><p class="sub">Testimonials</p><h2 class="ttl">What They Are Talking About Charitics</h2></div>
-</div>
+<section class="tst sec" id="testimonials">
+<div class="ctr"><div class="sh"><p class="sub">Testimonials</p><h2 class="ttl">What They Are Talking About Charitics</h2></div></div>
 <div class="tst-wrap">
 <div class="tsg" id="tsg">
-  <!-- Originaux -->
   <div class="tsk"><div class="tss">&#9733;&#9733;&#9733;&#9733;&#9734;</div><p class="tst2">Praesent ut lacus a velit tincidunt aliquam a eget urna. Sed ullamcorper tristique nisl at phaetra turpis accumsan et etiam eu sollicitudin eros. In imperdiet accumsan.</p><div class="tsf"><div class="tsau"><img src="https://charitics.temptics.com/assets/img/member-1.jpg" alt=""/><div><strong>Esther Howard</strong><span>Web Designer</span></div></div><div class="tsq">&#10077;</div></div></div>
   <div class="tsk"><div class="tss">&#9733;&#9733;&#9733;&#9733;&#9734;</div><p class="tst2">Praesent ut lacus a velit tincidunt aliquam a eget urna. Sed ullamcorper tristique nisl at phaetra turpis accumsan et etiam eu sollicitudin eros. In imperdiet accumsan.</p><div class="tsf"><div class="tsau"><img src="https://charitics.temptics.com/assets/img/member-2.jpg" alt=""/><div><strong>Esther Howard</strong><span>Web Designer</span></div></div><div class="tsq">&#10077;</div></div></div>
   <div class="tsk"><div class="tss">&#9733;&#9733;&#9733;&#9733;&#9734;</div><p class="tst2">Praesent ut lacus a velit tincidunt aliquam a eget urna. Sed ullamcorper tristique nisl at phaetra turpis accumsan et etiam eu sollicitudin eros. In imperdiet accumsan.</p><div class="tsf"><div class="tsau"><img src="https://charitics.temptics.com/assets/img/member-3.jpg" alt=""/><div><strong>Esther Howard</strong><span>Web Designer</span></div></div><div class="tsq">&#10077;</div></div></div>
   <div class="tsk"><div class="tss">&#9733;&#9733;&#9733;&#9733;&#9734;</div><p class="tst2">Praesent ut lacus a velit tincidunt aliquam a eget urna. Sed ullamcorper tristique nisl at phaetra turpis accumsan et etiam eu sollicitudin eros. In imperdiet accumsan.</p><div class="tsf"><div class="tsau"><img src="https://charitics.temptics.com/assets/img/member-4.jpg" alt=""/><div><strong>Esther Howard</strong><span>Web Designer</span></div></div><div class="tsq">&#10077;</div></div></div>
   <div class="tsk"><div class="tss">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="tst2">Praesent ut lacus a velit tincidunt aliquam a eget urna. Sed ullamcorper tristique nisl at phaetra turpis accumsan et etiam eu sollicitudin eros. In imperdiet accumsan.</p><div class="tsf"><div class="tsau"><img src="https://charitics.temptics.com/assets/img/member-1.jpg" alt=""/><div><strong>James Martin</strong><span>Developer</span></div></div><div class="tsq">&#10077;</div></div></div>
-  <!-- Duplicats pour boucle infinie -->
   <div class="tsk"><div class="tss">&#9733;&#9733;&#9733;&#9733;&#9734;</div><p class="tst2">Praesent ut lacus a velit tincidunt aliquam a eget urna. Sed ullamcorper tristique nisl at phaetra turpis accumsan et etiam eu sollicitudin eros. In imperdiet accumsan.</p><div class="tsf"><div class="tsau"><img src="https://charitics.temptics.com/assets/img/member-1.jpg" alt=""/><div><strong>Esther Howard</strong><span>Web Designer</span></div></div><div class="tsq">&#10077;</div></div></div>
   <div class="tsk"><div class="tss">&#9733;&#9733;&#9733;&#9733;&#9734;</div><p class="tst2">Praesent ut lacus a velit tincidunt aliquam a eget urna. Sed ullamcorper tristique nisl at phaetra turpis accumsan et etiam eu sollicitudin eros. In imperdiet accumsan.</p><div class="tsf"><div class="tsau"><img src="https://charitics.temptics.com/assets/img/member-2.jpg" alt=""/><div><strong>Esther Howard</strong><span>Web Designer</span></div></div><div class="tsq">&#10077;</div></div></div>
   <div class="tsk"><div class="tss">&#9733;&#9733;&#9733;&#9733;&#9734;</div><p class="tst2">Praesent ut lacus a velit tincidunt aliquam a eget urna. Sed ullamcorper tristique nisl at phaetra turpis accumsan et etiam eu sollicitudin eros. In imperdiet accumsan.</p><div class="tsf"><div class="tsau"><img src="https://charitics.temptics.com/assets/img/member-3.jpg" alt=""/><div><strong>Esther Howard</strong><span>Web Designer</span></div></div><div class="tsq">&#10077;</div></div></div>
@@ -784,14 +673,14 @@ function toggleMobItem(el){
 </section>
 
 <!-- BLOG -->
-<section class="blg sec">
+<section class="blg sec" id="blog">
 <div class="ctr bgi">
 <div class="bgl">
 <p class="sub">Latest Blog</p><h2 class="ttl">Read Our Latest News</h2>
 <p style="color:#6b7280;margin-bottom:24px">We help companies develop powerful corporate social responsibility, grantmaking, and employee engagement strategies.</p>
 <div class="bnn"><button class="bnb" onclick="slB(-1)">&larr;</button><button class="bnb" onclick="slB(1)">&rarr;</button></div>
 </div>
-<div class="bgr" onmouseenter="bPause=true" onmouseleave="bPause=false">
+<div class="bgr">
 <div class="bgt" id="bgt">
 <div class="bgc"><div class="biw"><div class="bdb"><span class="bdy">15</span><span class="bdm">Dec</span></div><img src="https://charitics.temptics.com/assets/img/blog-b-3.jpg" alt=""/></div><div class="bmt"><span>&#128100; By Admin</span><span>&#127991; Donation</span></div><hr/><h4 class="bgt2">The sun and the sand makes beaches beautiful</h4><a href="#" class="brd">Read More &rarr;</a></div>
 <div class="bgc"><div class="biw"><div class="bdb"><span class="bdy">15</span><span class="bdm">Dec</span></div><img src="https://charitics.temptics.com/assets/img/blog-b-1.jpg" alt=""/></div><div class="bmt"><span>&#128100; By Admin</span><span>&#127991; Donation</span></div><hr/><h4 class="bgt2">Give Education, It's The Best Gift Ever.</h4><a href="#" class="brd">Read More &rarr;</a></div>
@@ -806,18 +695,19 @@ function toggleMobItem(el){
 <section class="gal">
 <div class="gal-wrap">
 <div class="gtk">
-<div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-1.png" alt=""/></div>
-<div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-2.png" alt=""/></div>
-<div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-3.png" alt=""/></div>
-<div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-4.png" alt=""/></div>
-<div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-5.png" alt=""/></div>
-<div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-6.png" alt=""/></div>
-<div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-1.png" alt=""/></div>
-<div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-2.png" alt=""/></div>
-<div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-3.png" alt=""/></div>
-<div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-4.png" alt=""/></div>
-<div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-5.png" alt=""/></div>
-<div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-6.png" alt=""/></div>
+  <div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-1.png" alt=""/><div class="gcc-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+  <div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-2.png" alt=""/><div class="gcc-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+  <div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-3.png" alt=""/><div class="gcc-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+  <div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-4.png" alt=""/><div class="gcc-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+  <div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-5.png" alt=""/><div class="gcc-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+  <div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-6.png" alt=""/><div class="gcc-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+  <!-- Doublons boucle infinie -->
+  <div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-1.png" alt=""/><div class="gcc-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+  <div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-2.png" alt=""/><div class="gcc-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+  <div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-3.png" alt=""/><div class="gcc-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+  <div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-4.png" alt=""/><div class="gcc-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+  <div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-5.png" alt=""/><div class="gcc-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+  <div class="gcc"><img src="https://charitics.temptics.com/assets/img/gallery-item-6.png" alt=""/><div class="gcc-overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
 </div>
 </div>
 </section>
@@ -825,85 +715,35 @@ function toggleMobItem(el){
 <!-- FOOTER -->
 <div class="fcb" style="position:relative;z-index:10">
 <div class="fbi">
-  <div class="fbi2">
-    <div class="fico"><svg width="20" height="20" fill="white" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-    <div><small>Address</small><strong>4648 Rocky Road Philadelphia PA, 1920</strong></div>
-  </div>
-  <div class="fbi2">
-    <div class="fico"><svg width="20" height="20" fill="white" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
-    <div><small>Send Email</small><strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="87eee9e1e8c7e2ffeaf7ebe2a9e4e8ea">[email&#160;protected]</a></strong></div>
-  </div>
-  <div class="fbi2">
-    <div class="fico"><svg width="20" height="20" fill="white" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.29 6.29l1.42-1.42a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
-    <div><small>Call Emergency</small><strong>+88 0123 654 99</strong></div>
-  </div>
+  <div class="fbi2"><div class="fico"><svg width="20" height="20" fill="white" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><small>Address</small><strong>4648 Rocky Road Philadelphia PA, 1920</strong></div></div>
+  <div class="fbi2"><div class="fico"><svg width="20" height="20" fill="white" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div><small>Send Email</small><strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="ff96919990bf9c979e8d968b969c8cd19c9092">[email&#160;protected]</a></strong></div></div>
+  <div class="fbi2"><div class="fico"><svg width="20" height="20" fill="white" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.29 6.29l1.42-1.42a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><small>Call Emergency</small><strong>+88 0123 654 99</strong></div></div>
 </div>
 </div>
 
 <footer class="ftr">
 <div class="fma"><div class="ctr fgr">
-
-  <!-- Col 1 : Logo + desc + socials -->
   <div class="fc">
     <a href="#" class="flo"><span class="lh">&#9829;</span> Charitics</a>
     <p style="margin-bottom:20px;line-height:1.8;font-size:.88rem">Phasellus ultricies aliquam volutpat ullamcorper laoreet neque, a lacinia curabitur lacinia mollis</p>
-    <div class="fso">
-      <a href="#">f</a>
-      <a href="#"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.849L1.254 2.25H8.08l4.259 5.634 5.905-5.634zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
-      <a href="#">in</a>
-      <a href="#"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg></a>
-    </div>
+    <div class="fso"><a href="#">f</a><a href="#"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.849L1.254 2.25H8.08l4.259 5.634 5.905-5.634zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="#">in</a><a href="#"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg></a></div>
   </div>
-
-  <!-- Col 2 : Quick Links -->
   <div class="fc">
     <h4>Quick Links</h4>
-    <ul>
-      <li><a href="#">About Us</a></li>
-      <li><a href="#">Our Services</a></li>
-      <li><a href="#">Our Blogs</a></li>
-      <li><a href="#">FAQ'S</a></li>
-      <li><a href="#">Contact Us</a></li>
-    </ul>
+    <ul><li><a href="#">About Us</a></li><li><a href="#">Our Services</a></li><li><a href="#">Our Blogs</a></li><li><a href="#">FAQ'S</a></li><li><a href="#">Contact Us</a></li></ul>
   </div>
-
-  <!-- Col 3 : Recent Posts -->
   <div class="fc">
     <h4>Recent Posts</h4>
-    <div class="rpo">
-      <img src="https://charitics.temptics.com/assets/img/blog-2.jpg" alt=""/>
-      <div>
-        <div class="rpo-info"><small>&#128197; May 12, 2025</small></div>
-        <a href="#">There are many vario ns of passages of</a>
-      </div>
-    </div>
-    <div class="rpo">
-      <img src="https://charitics.temptics.com/assets/img/blog-1.jpg" alt=""/>
-      <div>
-        <div class="rpo-info"><small>&#128197; May 12, 2025</small></div>
-        <a href="#">There are many vario ns of passages of</a>
-      </div>
-    </div>
+    <div class="rpo"><img src="https://charitics.temptics.com/assets/img/blog-2.jpg" alt=""/><div><div class="rpo-info"><small>&#128197; May 12, 2025</small></div><a href="#">There are many vario ns of passages of</a></div></div>
+    <div class="rpo"><img src="https://charitics.temptics.com/assets/img/blog-1.jpg" alt=""/><div><div class="rpo-info"><small>&#128197; May 12, 2025</small></div><a href="#">There are many vario ns of passages of</a></div></div>
   </div>
-
-  <!-- Col 4 : Contact Us -->
   <div class="fc">
     <h4>Contact Us</h4>
-    <div class="fct-line">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-      <a href="#"><span class="__cf_email__" data-cfemail="0c65626a634c69746d617c6069226f6361">[email&#160;protected]</span></a>
-    </div>
-    <div class="fct-line">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.29 6.29l1.42-1.42a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-      <a href="#">123-456-7890</a>
-    </div>
-    <div class="nws">
-      <input type="email" placeholder="Your Email Address"/>
-      <button onclick="window.scrollTo({top:0,behavior:'instant'})">&rarr;</button>
-    </div>
+    <div class="fct-line"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="#"><span class="__cf_email__" data-cfemail="3e575058517e5d565f4c574a575d4d105d5153">[email&#160;protected]</span></a></div>
+    <div class="fct-line"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.29 6.29l1.42-1.42a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="#">123-456-7890</a></div>
+    <div class="nws"><input type="email" placeholder="Your Email Address"/><button>&rarr;</button></div>
     <label class="pck"><input type="checkbox" style="margin:0"/> I agree with the <a href="#">Privacy Policy</a></label>
   </div>
-
 </div></div>
 <div class="fbt"><div class="ctr fbi3">
   <p style="color:#fff">&copy; 2026 Charitics. All rights reserved</p>
@@ -911,14 +751,31 @@ function toggleMobItem(el){
 </div></div>
 </footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 // NAVBAR
 window.addEventListener('scroll',function(){
   document.getElementById('nav').classList.toggle('scrolled',window.scrollY>50);
 });
 
+function openMobMenu(){
+  document.getElementById('mobMenu').classList.add('open');
+  document.getElementById('mobOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeMobMenu(){
+  document.getElementById('mobMenu').classList.remove('open');
+  document.getElementById('mobOverlay').classList.remove('open');
+  document.body.style.overflow='';
+}
+function toggleMobItem(el){
+  var item=el.parentElement;
+  var isOpen=item.classList.contains('open');
+  document.querySelectorAll('.mob-item').forEach(function(i){i.classList.remove('open');});
+  if(!isOpen)item.classList.add('open');
+}
+
 // DONATIONS CAROUSEL
-var di=0,dPause=false;
+var di=0;
 function slD(d){
   var t=document.getElementById('dtr');
   var cs=t.querySelectorAll('.dca');
@@ -949,10 +806,10 @@ function renderDots(){
     el.appendChild(b);
   }
 }
-setInterval(function(){if(!dPause)slD(1);},1500);
+setInterval(function(){slD(1);},1500);
 
 // BLOG CAROUSEL
-var bi=0,bPause=false;
+var bi=0;
 function slB(d){
   var t=document.getElementById('bgt');
   var cs=t.querySelectorAll('.bgc');
@@ -964,30 +821,23 @@ function slB(d){
   if(bi<0)bi=mx;
   t.style.transform='translateX(-'+bi*cw+'px)';
 }
-setInterval(function(){if(!bPause)slB(1);},4000);
+setInterval(function(){slB(1);},4000);
 
-// TESTIMONIALS — boucle infinie CSS (comme la galerie)
-// Les cartes sont dupliquées dans le HTML pour la boucle sans saut
-
-// STATS IMAGE AU SURVOL (hover)
+// STATS
 function showStat(el){
   var bg=el.querySelector('.stc-bg');
-  if(!bg.style.backgroundImage){
-    bg.style.backgroundImage="url('"+el.getAttribute('data-img')+"')";
-  }
+  if(!bg.style.backgroundImage){bg.style.backgroundImage="url('"+el.getAttribute('data-img')+"')";}
   el.classList.add('img-on');
 }
-function hideStat(el){
-  el.classList.remove('img-on');
-}
+function hideStat(el){el.classList.remove('img-on');}
 
-// TEAM CLICK
+// TEAM
 function activateCard(card){
   document.querySelectorAll('.tcd').forEach(function(c){c.classList.remove('act');});
   card.classList.add('act');
 }
 
-// DONATE AMOUNT BUTTONS
+// DONATE
 function sA(b,val){
   document.querySelectorAll('.ambt').forEach(function(x){x.classList.remove('active');});
   b.classList.add('active');
@@ -995,7 +845,7 @@ function sA(b,val){
   if(inp&&val)inp.value=val;
 }
 
-// ACCORDION VOLUNTEER
+// ACCORDION
 function tA(head){
   var item=head.parentElement;
   var body=item.querySelector('.acb');
@@ -1005,10 +855,7 @@ function tA(head){
     var b=i.querySelector('.acb');
     if(b)b.style.display='none';
   });
-  if(!isOpen){
-    item.classList.add('op');
-    if(body)body.style.display='block';
-  }
+  if(!isOpen){item.classList.add('op');if(body)body.style.display='block';}
 }
 
 // INIT
@@ -1018,8 +865,6 @@ document.addEventListener('DOMContentLoaded',function(){
   renderDots();
 });
 </script>
-
-<!-- SCROLL TO TOP -->
 <style>#stt{display:none}</style>
 </body>
 </html>
