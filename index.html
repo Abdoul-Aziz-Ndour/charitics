@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>Charitics</title>
+<title>Charitics - Home</title>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="style.css"/>
+<link rel="stylesheet" href="style.css"/>   <!-- CSS commun -->
+<link rel="stylesheet" href="index.css"/>   <!-- CSS spécifique home -->
 </head>
-<body>
 
 <!-- NAVBAR -->
 <nav class="nav" id="nav">
 <a href="#" class="nlo"><span class="lh">&#9829;</span> Charitics</a>
 <div class="nri">
 <ul class="nme" id="nme">
-<li class="hd"><a href="#home">Home <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#home">Home 1</a></li><li><a href="#about">Home 2</a></li></ul></li>
-<li><a href="#about">About</a></li>
+<li class="hd"><a href="#home">Home <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#home">Home 1</a></li><li><a href="home2.html">Home 2</a></li></ul></li>
+<li><a href="about.html">About</a></li>
 <li class="hd"><a href="#team">Pages <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#volunteer">Services</a></li><li><a href="#donation">Services Details</a></li><li><a href="#team">Projects</a></li><li><a href="#Projet">Projet Details</a></li><li><a href="#team">Team</a></li><li><a href="#team-member">Team Member Details</a></li><li><a href="#Pricing Plans">Pricing Plans</a></li><li><a href="#FAQs">FAQs</a></li><li><a href="#404">404</a></li></ul></li>
 <li class="hd"><a href="#donation">Donation <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#donation">Donation Listing</a></li><li><a href="#donation">Donation Details</a></li></ul></li>
 <li class="hd"><a href="#event">Event <span class="chv">&#9662;</span></a><ul class="drp"><li><a href="#event">Events</a></li><li><a href="#event">Events Details</a></li></ul></li>
@@ -42,10 +42,10 @@
   <nav class="mob-nav">
     <div class="mob-item">
       <div class="mob-link" onclick="toggleMobItem(this)">Home <span class="chv">&#9662;</span></div>
-      <div class="mob-sub"><a href="#home" onclick="closeMobMenu()">Home 1</a><a href="#about" onclick="closeMobMenu()">Home 2</a></div>
+      <div class="mob-sub"><a href="#home" onclick="closeMobMenu()">Home 1</a><a href="home2.html">Home 2</a></div>
     </div>
     <div class="mob-item">
-      <div class="mob-link" onclick="closeMobMenu();window.location.hash='about'">About</div>
+      <div class="mob-link" onclick="closeMobMenu()"><a href='about.html' style='color:inherit;text-decoration:none'>About</a</div>
     </div>
     <div class="mob-item">
       <div class="mob-link" onclick="toggleMobItem(this)">Pages <span class="chv">&#9662;</span></div>
@@ -344,6 +344,7 @@
 </div></div>
 </footer>
 
-<script src="script.js"></script>
+<script src="script.js"></script>   <!-- JS commun -->
+<script src="index.js"></script>    <!-- JS spécifique home -->
 </body>
 </html>

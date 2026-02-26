@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Charitics - Home 2</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<link rel="stylesheet" href="home2.css"/>
+</head>
+<body>
+<nav class="nav" id="nav">
+<a href="index.html" class="nlo"><span class="lh">&#9829;</span> Charitics</a>
+<div class="nri">
+<ul class="nme" id="nme">
+<li class="hd"><a href="index.html">Home <span class="chv">&#9662;</span></a>
+<ul class="drp"><li><a href="index.html">Home 1</a></li><li><a href="home2.html">Home 2</a></li></ul></li>
+<li><a href="about.html">About</a></li>
+<li class="hd"><a href="#">Pages <span class="chv">&#9662;</span></a>
+<ul class="drp"><li><a href="#">Services</a></li><li><a href="#">Projects</a></li><li><a href="#">Team</a></li></ul></li>
+<li class="hd"><a href="#">Donation <span class="chv">&#9662;</span></a>
+<ul class="drp"><li><a href="#">Listing</a></li><li><a href="#">Details</a></li></ul></li>
+<li class="hd"><a href="#">Event <span class="chv">&#9662;</span></a>
+<ul class="drp"><li><a href="#">Events</a></li><li><a href="#">Details</a></li></ul></li>
+<li class="hd"><a href="#">Blog <span class="chv">&#9662;</span></a>
+<ul class="drp"><li><a href="#">Blogs</a></li><li><a href="#">Details</a></li></ul></li>
+<li><a href="about.html">Contact</a></li>
+</ul>
+<div class="nac">
+<button class="bts"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+<a href="#" class="bto lg"><span class="barr">&raquo;</span> Join With us</a>
+<button class="hbg" id="hbgBtn" onclick="openMobMenu()"><span></span><span></span><span></span></button>
+</div>
+</div>
+</nav>
+
+<div class="mob-overlay" id="mobOverlay" onclick="closeMobMenu()"></div>
+<div class="mob-menu" id="mobMenu">
+  <div class="mob-head">
+    <div class="mob-logo"><span style="color:#f26522">&#9829;</span> Charitics</div>
+    <button class="mob-close" onclick="closeMobMenu()">&#10005;</button>
+  </div>
+  <nav class="mob-nav">
+    <div class="mob-item"><div class="mob-link" onclick="toggleMobItem(this)">Home <span class="chv">&#9662;</span></div><div class="mob-sub"><a href="index.html">Home 1</a><a href="home2.html">Home 2</a></div></div>
+    <div class="mob-item"><div class="mob-link" onclick="window.location.href='about.html'">About</div></div>
+    <div class="mob-item"><div class="mob-link" onclick="toggleMobItem(this)">Pages <span class="chv">&#9662;</span></div><div class="mob-sub"><a href="#">Services</a><a href="#">Projects</a><a href="#">Team</a></div></div>
+    <div class="mob-item"><div class="mob-link" onclick="toggleMobItem(this)">Donation <span class="chv">&#9662;</span></div><div class="mob-sub"><a href="#">Listing</a><a href="#">Details</a></div></div>
+    <div class="mob-item"><div class="mob-link" onclick="toggleMobItem(this)">Event <span class="chv">&#9662;</span></div><div class="mob-sub"><a href="#">Events</a><a href="#">Details</a></div></div>
+    <div class="mob-item"><div class="mob-link" onclick="toggleMobItem(this)">Blog <span class="chv">&#9662;</span></div><div class="mob-sub"><a href="#">Blogs</a><a href="#">Details</a></div></div>
+    <div class="mob-item"><div class="mob-link" onclick="window.location.href='about.html'">Contact</div></div>
+  </nav>
+  <div class="mob-footer">
+    <p class="mob-follow">Follow us</p>
+    <div class="mob-social"><a href="#">f</a><a href="#">X</a><a href="#">in</a><a href="#">&#9654;</a></div>
+  </div>
+</div>
+
+<script>
+function openMobMenu(){document.getElementById('mobMenu').classList.add('open');document.getElementById('mobOverlay').classList.add('open');document.body.style.overflow='hidden';}
+function closeMobMenu(){document.getElementById('mobMenu').classList.remove('open');document.getElementById('mobOverlay').classList.remove('open');document.body.style.overflow='';}
+function toggleMobItem(el){var item=el.parentElement;var isOpen=item.classList.contains('open');document.querySelectorAll('.mob-item').forEach(function(i){i.classList.remove('open');});if(!isOpen)item.classList.add('open');}
+window.addEventListener('scroll',function(){if(document.getElementById('nav'))document.getElementById('nav').classList.toggle('scrolled',window.scrollY>50);});
+</script>
+
+<!-- HERO SLIDER -->
+<section class="hero-slider">
+  <div class="hero-slides" id="heroSlides">
+    <div class="hero-slide" style="background-image:url('https://charitics.temptics.com/assets/img/banner-2-slide-2.jpg')"><div class="overlay"></div></div>
+    <div class="hero-slide" style="background-image:url('https://charitics.temptics.com/assets/img/banner-2-slide-1.jpg')"><div class="overlay"></div></div>
+    <div class="hero-slide" style="background-image:url('https://charitics.temptics.com/assets/img/banner-2-slide-3.jpg')"><div class="overlay"></div></div>
+  </div>
+  <div class="hcw ctr"><div class="hco">
+    <p class="htg"><span>&#9829;</span> Change The World Together</p>
+    <h1 class="hti">Empowering Hope Futures<br>Lives Through Giving</h1>
+    <p class="hde">It is a long established fact that a reader will be distracted lorem the readable content of a page when looking at layout.</p>
+    <div class="hac"><a href="#" class="bto lg"><span class="barr">&raquo;</span> Donate Now</a></div>
+  </div></div>
+  <div class="slider-dots">
+    <span class="dot active" onclick="goToSlide(0)"></span>
+    <span class="dot" onclick="goToSlide(1)"></span>
+    <span class="dot" onclick="goToSlide(2)"></span>
+  </div>
+  <button class="slider-arrow prev" onclick="changeSlide(-1)">&#10094;</button>
+  <button class="slider-arrow next" onclick="changeSlide(1)">&#10095;</button>
+</section>
+
+<!-- SERVICES — Nouveau design avec forme blanche arrondie -->
+<section class="services-section">
+
+  <!-- Forme blanche arrondie qui remonte sur le hero -->
+  <div class="services-top">
+    <div class="services-top-shape">
+      <div class="ts-bar">
+        <button class="ts-nav">&#8592;</button>
+        <div class="ts-images">
+          <img src="https://i.pravatar.cc/60?img=12" alt="" class="ts-img"/>
+          <img src="https://i.pravatar.cc/60?img=33" alt="" class="ts-img"/>
+          <img src="https://i.pravatar.cc/60?img=47" alt="" class="ts-img"/>
+        </div>
+        <button class="ts-nav">&#8594;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cartes services -->
+  <div class="ctr"><div class="services-grid">
+    <div class="service-card">
+      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+      <h3>Education Support</h3>
+      <p>Providing quality education and learning resources to children in need</p>
+    </div>
+    <div class="service-card">
+      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <h3>Healthcare Initiatives</h3>
+      <p>Ensuring access to medical care and health services for all</p>
+    </div>
+    <div class="service-card">
+      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+      <h3>Livelihood Programs</h3>
+      <p>Creating sustainable income opportunities for communities</p>
+    </div>
+    <div class="service-card">
+      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      <h3>Access to Water</h3>
+      <p>Providing clean and safe drinking water to communities</p>
+    </div>
+  </div></div>
+</section>
+
+<!-- VOLUNTEER & DONATION -->
+<section class="volunteer-donation">
+<div class="vd-left"><div class="vd-content">
+<h2 class="vd-title">Become A Volunteer</h2>
+<p class="vd-text">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit</p>
+<p class="vd-text">The aspernaturaut odit aut fugit, sed quia consequuntur. Nonprofits around the world apply</p>
+<div class="vd-features">
+<div class="vd-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Donate Money</span></div>
+<div class="vd-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Handle With Care</span></div>
+<div class="vd-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Donate Money</span></div>
+</div>
+<button class="vd-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="13 17 18 12 13 7"></polyline><polyline points="6 17 11 12 6 7"></polyline></svg>Become A Volunteer</button>
+</div></div>
+<div class="vd-right"><div class="vd-content">
+<h2 class="vd-title">Send a Gift For Children's</h2>
+<p class="vd-text">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit</p>
+<div class="donation-amounts">
+<button class="amount-btn active">$10</button><button class="amount-btn">$20</button><button class="amount-btn">$30</button><button class="amount-btn">$40</button><button class="amount-btn">$50</button>
+</div>
+<div class="donation-custom">
+<input type="number" value="10" class="custom-amount"/>
+<button class="donate-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="13 17 18 12 13 7"></polyline><polyline points="6 17 11 12 6 7"></polyline></svg>Donate Now</button>
+</div>
+</div></div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-new sec">
+<div class="ctr"><div class="about-container">
+<div style="display:flex;justify-content:center;align-items:center">
+<div class="about-img-wrapper"><img src="https://charitics.temptics.com/assets/img/about-2-img.jpg" alt="" class="about-img"/><div class="experience-badge"><span class="exp-number">15+</span><span class="exp-text">Years Of Experience</span></div></div>
+</div>
+<div>
+<p class="sub">About US</p>
+<h2 class="ttl">We Believe This Life's About Give For Poor People.</h2>
+<p class="about-text">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit The aspernaturaut odit aut fugit, sed quia consequuntur. Nonprofits around the world apply and join us to access more funding.</p>
+<div class="mission-vision">
+<div class="mv-item"><div class="mv-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><div class="mv-content"><h3>Our Mission</h3><p>The World Apply And Join us to Access Funding.</p></div></div>
+<div class="mv-item"><div class="mv-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div><div class="mv-content"><h3>Our Vision</h3><p>The World Apply And Join us to Access Funding.</p></div></div>
+</div>
+<a href="about.html" class="bto lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="13 17 18 12 13 7"></polyline><polyline points="6 17 11 12 6 7"></polyline></svg>Explore More</a>
+</div>
+</div></div>
+</section>
+
+<!-- SERVICES CARDS -->
+<section class="services-cards-sec sec">
+<div class="ctr">
+<p class="sub">Together, We Can Change Lives Forever.</p>
+<h2 class="ttl" style="margin-bottom:48px">Our Non-Profit Services You Must Love</h2>
+<div class="services-cards-wrapper">
+<div class="services-cards" id="servicesCards">
+<div class="service-card-item"><div class="sci-img"><img src="https://charitics.temptics.com/assets/img/service-2.jpg" alt=""/></div><div class="sci-content"><h3>Child Medical Research</h3><p>Professional Detailed Residential Cleaning, Ensuring Spotless Homes And Healthy Living Spaces.</p><a href="#" class="view-details">View Details &nearr;</a></div></div>
+<div class="service-card-item"><div class="sci-img"><img src="https://charitics.temptics.com/assets/img/service-3.jpg" alt=""/></div><div class="sci-content"><h3>Development Programs</h3><p>Professional Detailed Residential Cleaning, Ensuring Spotless Homes And Healthy Living Spaces.</p><a href="#" class="view-details">View Details &nearr;</a></div></div>
+<div class="service-card-item"><div class="sci-img"><img src="https://charitics.temptics.com/assets/img/service-4.jpg" alt=""/></div><div class="sci-content"><h3>Fund Raised &amp; Donation</h3><p>Professional Detailed Residential Cleaning, Ensuring Spotless Homes And Healthy Living Spaces.</p><a href="#" class="view-details">View Details &nearr;</a></div></div>
+<div class="service-card-item"><div class="sci-img"><img src="https://charitics.temptics.com/assets/img/service-1.jpg" alt=""/></div><div class="sci-content"><h3>Education Support</h3><p>Professional Detailed Residential Cleaning, Ensuring Spotless Homes And Healthy Living Spaces.</p><a href="#" class="view-details">View Details &nearr;</a></div></div>
+</div>
+</div></div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects-sec">
+<div class="ctr">
+<p class="sub" style="justify-content:center">Our Complete Projects</p>
+<h2 class="ttl" style="text-align:center;margin-bottom:48px">Our Non-Profit complete projects You Must Love</h2>
+<div class="projects-grid">
+<div class="project-card"><div class="pci"><img src="https://charitics.temptics.com/assets/img/project-1.jpg" alt=""/></div><div class="pco"><h3>Child trouble &amp; care</h3><p>Domestic &amp; Transportation</p><a href="#" class="pca"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a></div></div>
+<div class="project-card"><div class="pci"><img src="https://charitics.temptics.com/assets/img/project-2.jpg" alt=""/></div><div class="pco"><h3>Child trouble &amp; care</h3><p>Domestic &amp; Transportation</p><a href="#" class="pca"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a></div></div>
+<div class="project-card"><div class="pci"><img src="https://charitics.temptics.com/assets/img/project-3.jpg" alt=""/></div><div class="pco"><h3>Child trouble &amp; care</h3><p>Domestic &amp; Transportation</p><a href="#" class="pca"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a></div></div>
+<div class="project-card"><div class="pci"><img src="https://charitics.temptics.com/assets/img/project-4.jpg" alt=""/></div><div class="pco"><h3>Child trouble &amp; care</h3><p>Domestic &amp; Transportation</p><a href="#" class="pca"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a></div></div>
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta-donation">
+<div class="cta-bg"><img src="http://charitics.temptics.com/assets/img/cta-bg.jpg" alt=""/><div class="overlay"></div></div>
+<div class="ctr"><div class="cta-content">
+<p class="cta-label"><span>&#9829;</span> Start Donating Poor People</p>
+<h2 class="cta-title">Children Need Your Help By Donating Today</h2>
+<a href="#" class="cta-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="13 17 18 12 13 7"></polyline><polyline points="6 17 11 12 6 7"></polyline></svg>Get A Quote</a>
+</div></div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-new sec">
+<div class="ctr">
+<p class="sub">Start donating poor people</p>
+<h2 class="ttl" style="margin-bottom:48px">What People Say About us</h2>
+<div class="testi-wrapper" style="position:relative">
+<div class="testi-left">
+<div><span class="rating-number">4.9</span><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div><p>5 Start Rating</p></div>
+<p class="testi-desc">Sed ullamcorper tristique nisl at pharetra turpis accumsan et etiam eu sollicitudin eros.</p>
+<div class="testi-avatars"><img src="https://i.pravatar.cc/60?img=11" alt=""/><img src="https://i.pravatar.cc/60?img=5" alt=""/><img src="https://i.pravatar.cc/60?img=9" alt=""/><img src="https://i.pravatar.cc/60?img=3" alt=""/></div>
+</div>
+<div class="testi-right">
+<div class="quote-icon">&#10077;&#10077;</div>
+<p class="testi-text">"Climb it see the world, not so the world can see you. This is due to their excellent service. Targ consultation apartments."</p>
+<div class="testi-author"><img src="https://i.pravatar.cc/60?img=5" alt=""/><div><h4>Daniyel Karlos</h4><span>Web Designer</span></div></div>
+<div class="testi-nav"><button class="tnav-btn">&#8592;</button><button class="tnav-btn">&#8594;</button></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-new sec">
+<div class="contact-wrapper">
+<div class="contact-left"><img src="https://charitics.temptics.com/assets/img/contact-img.jpg" alt=""/></div>
+<div class="contact-right">
+<p class="sub">Contact us</p>
+<h2 class="ttl" style="color:#fff;margin-bottom:32px">Send Us Message For Donation</h2>
+<form class="contact-form">
+<div class="form-row"><input type="text" placeholder="Your Name"/><input type="email" placeholder="Email Address"/></div>
+<div class="form-row"><input type="tel" placeholder="Phone Number"/><input type="text" placeholder="Subject"/></div>
+<textarea placeholder="Type your message" rows="5"></textarea>
+<button type="submit" class="bto lg"><span class="barr">&raquo;</span> Send Message</button>
+</form>
+</div>
+</div>
+</section>
+
+<!-- BLOG -->
+<section class="blog-new sec">
+<div class="ctr">
+<div class="blog-header"><div><p class="sub">Latest Blog</p><h2 class="ttl">Read Our Latest News</h2></div><a href="#" class="bto lg"><span class="barr">&raquo;</span> All Blogs</a></div>
+<div class="blog-grid">
+<article class="blog-card"><div class="blog-img"><img src="https://charitics.temptics.com/assets/img/blog-1.jpg" alt=""/><div class="blog-date"><span class="day">15</span><span class="month">Dec</span></div></div><div class="blog-content"><div class="blog-meta"><span>&#128100; By Admin</span><span>&#127991; Donation</span></div><h3>Give Education, It's The Best Gift Ever.</h3><a href="#" class="read-more">Read More &rarr;</a></div></article>
+<article class="blog-card"><div class="blog-img"><img src="https://charitics.temptics.com/assets/img/blog-2.jpg" alt=""/><div class="blog-date"><span class="day">15</span><span class="month">Dec</span></div></div><div class="blog-content"><div class="blog-meta"><span>&#128100; By Admin</span><span>&#127991; Donation</span></div><h3>Don't treat oceans as universal garbage cans</h3><a href="#" class="read-more">Read More &rarr;</a></div></article>
+<article class="blog-card"><div class="blog-img"><img src="https://charitics.temptics.com/assets/img/blog-3.jpg" alt=""/><div class="blog-date"><span class="day">15</span><span class="month">Dec</span></div></div><div class="blog-content"><div class="blog-meta"><span>&#128100; By Admin</span><span>&#127991; Donation</span></div><h3>The sun and the sand makes beaches beautiful</h3><a href="#" class="read-more">Read More &rarr;</a></div></article>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-new">
+<div class="footer-top"><div class="ctr"><div class="footer-grid">
+<div class="footer-col"><a href="index.html" class="footer-logo"><span>&#9829;</span> Charitics</a><p>Phasellus ultricies aliquam volutpat ullamcorper laoreet neque, a lacinia curabitur lacinia mollis</p><div class="social-links"><a href="#">f</a><a href="#">t</a><a href="#">in</a><a href="#">yt</a></div></div>
+<div class="footer-col"><h4>Quick Links</h4><ul><li><a href="about.html"><span>&raquo;</span> About Us</a></li><li><a href="#"><span>&raquo;</span> Our Services</a></li><li><a href="#"><span>&raquo;</span> Our Blogs</a></li><li><a href="#"><span>&raquo;</span> FAQ'S</a></li><li><a href="about.html"><span>&raquo;</span> Contact Us</a></li></ul></div>
+<div class="footer-col"><h4>Recent Posts</h4><div class="recent-posts"><div class="rp-item"><img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=80&q=70" alt=""/><div><span>&#128197; May 12, 2025</span><p>There are many variations of passages of</p></div></div><div class="rp-item"><img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=80&q=70" alt=""/><div><span>&#128197; May 12, 2025</span><p>There are many variations of passages of</p></div></div></div></div>
+<div class="footer-col"><h4>Contact Us</h4><p>&#9993; info@charitics.com</p><p>&#128222; 123-456-7890</p><div class="footer-newsletter"><input type="email" placeholder="Your Email Address"/><button>&rarr;</button></div></div>
+</div></div></div>
+<div class="footer-bottom"><div class="ctr"><p style="color:#fff">&copy; 2026 Charitics. All rights reserved</p><div class="footer-links"><a href="#">Terms &amp; Conditions</a><a href="#">Privacy Policy</a></div></div></div>
+</footer>
+
+<script src="script.js"></script>
+<script src="home2.js"></script>
+</body>
+</html>

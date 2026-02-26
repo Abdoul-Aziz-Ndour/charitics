@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charitics - About Us</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css"/>    <!-- CSS commun -->
+    <link rel="stylesheet" href="about.css"/>    <!-- CSS spécifique About -->
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="nav" id="nav">
+<a href="index.html" class="nlo"><span class="lh">&#9829;</span> Charitics</a>
+<div class="nri">
+<ul class="nme">
+<li class="hd"><a href="#">Home <span class="chv">&#9662;</span></a>
+<ul class="drp"><li><a href="index.html">Home 1</a></li><li><a href="home2.html">Home 2</a></li></ul></li>
+<li><a href="#about">About</a></li>
+<li class="hd"><a href="#">Pages <span class="chv">&#9662;</span></a>
+<ul class="drp"><li><a href="#team">Our Team</a></li><li><a href="#testimonials">Testimonials</a></li><li><a href="#">FAQ</a></li></ul></li>
+<li class="hd"><a href="#">Donation <span class="chv">&#9662;</span></a>
+<ul class="drp"><li><a href="#">Donation Page</a></li><li><a href="#">Donation Single</a></li></ul></li>
+<li class="hd"><a href="#">Event <span class="chv">&#9662;</span></a>
+<ul class="drp"><li><a href="#event">Event Page</a></li><li><a href="#">Event Single</a></li></ul></li>
+<li class="hd"><a href="#">Blog <span class="chv">&#9662;</span></a>
+<ul class="drp"><li><a href="#">Blog Grid</a></li><li><a href="#">Blog Standard</a></li></ul></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<div class="nac">
+<button class="bts"><i class="fas fa-search"></i></button>
+<a href="#" class="bto lg"><span class="barr">&#187;</span> Join With us</a>
+<button class="hbg-btn" onclick="openMobMenu()"><span></span><span></span><span></span></button>
+</div>
+</div>
+</nav>
+
+<!-- MOBILE MENU OVERLAY -->
+<div class="mob-overlay" id="mobOverlay" onclick="closeMobMenu()"></div>
+
+<!-- MOBILE MENU DRAWER -->
+<div class="mob-menu" id="mobMenu">
+  <div class="mob-head">
+    <div class="mob-logo"><span style="color:var(--or)">&#9829;</span> Charitics</div>
+    <button class="mob-close" onclick="closeMobMenu()">&#10005;</button>
+  </div>
+  <nav class="mob-nav">
+    <div class="mob-item">
+      <div class="mob-link" onclick="toggleMobItem(this)">Home <span class="chv">&#9662;</span></div>
+      <div class="mob-sub"><a href="index.html" onclick="closeMobMenu()">Home 1</a><a href="home2.html" onclick="closeMobMenu()">Home 2</a></div>
+    </div>
+    <div class="mob-item">
+      <div class="mob-link" onclick="closeMobMenu();window.location.hash='about'">About</div>
+    </div>
+    <div class="mob-item">
+      <div class="mob-link" onclick="toggleMobItem(this)">Pages <span class="chv">&#9662;</span></div>
+      <div class="mob-sub"><a href="#team" onclick="closeMobMenu()">Our Team</a><a href="#testimonials" onclick="closeMobMenu()">Testimonials</a><a href="#" onclick="closeMobMenu()">FAQ</a></div>
+    </div>
+    <div class="mob-item">
+      <div class="mob-link" onclick="toggleMobItem(this)">Donation <span class="chv">&#9662;</span></div>
+      <div class="mob-sub"><a href="#" onclick="closeMobMenu()">Donation Page</a><a href="#" onclick="closeMobMenu()">Donation Single</a></div>
+    </div>
+    <div class="mob-item">
+      <div class="mob-link" onclick="toggleMobItem(this)">Event <span class="chv">&#9662;</span></div>
+      <div class="mob-sub"><a href="#event" onclick="closeMobMenu()">Event Page</a><a href="#" onclick="closeMobMenu()">Event Single</a></div>
+    </div>
+    <div class="mob-item">
+      <div class="mob-link" onclick="toggleMobItem(this)">Blog <span class="chv">&#9662;</span></div>
+      <div class="mob-sub"><a href="#" onclick="closeMobMenu()">Blog Grid</a><a href="#" onclick="closeMobMenu()">Blog Standard</a></div>
+    </div>
+    <div class="mob-item">
+      <div class="mob-link" onclick="closeMobMenu();window.location.hash='contact'">Contact</div>
+    </div>
+  </nav>
+  <div class="mob-footer">
+    <p class="mob-follow">Follow us</p>
+    <div class="mob-social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>About Us</h1>
+    <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-angle-double-right"></i>
+        <span>About Us</span>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about sec" id="about">
+    <div class="ctr abi">
+        <div class="ahw">
+            <div class="psp"></div><div class="dc1"></div><div class="dc2"></div>
+            <svg width="0" height="0" style="position:absolute;overflow:hidden"><defs><clipPath id="hc" clipPathUnits="userSpaceOnUse"><path d="M210 370 C 150 320,10 250,10 140 C 10 65,70 20,140 20 C 173 20,200 38,210 58 C 220 38,247 20,280 20 C 350 20,410 65,410 140 C 410 250,270 320,210 370Z"/></clipPath></defs></svg>
+            <div class="hct">
+                <div class="him" style="clip-path:url(#hc)"><img src="https://charitics.temptics.com/assets/img/about-img.png" alt=""/></div>
+                <div class="his"><img src="https://charitics.temptics.com/assets/img/events-vector-1.png" alt=""/></div>
+                <div class="hbg2"><span class="hbl">Years Of Experience</span></div>
+            </div>
+        </div>
+        <div class="aco">
+            <p class="sub">About US</p>
+            <h2 class="ttl">Helping Each Other can Make World Better</h2>
+            <p style="margin-bottom:28px;line-height:1.8;color:var(--tx)">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit The aspernaturaut odit aut fugit, sed quia consequuntur. Nonprofits around the world apply and join us.</p>
+            <div class="atr">
+                <div class="ati"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M18 11V6a2 2 0 0 0-4 0v0M14 10V4a2 2 0 0 0-4 0v2M10 10.5V6a2 2 0 0 0-4 0v8M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg></div>
+                <div class="att"><strong>Start Helping Team</strong></div>
+                <div class="ata"><img src="https://i.pravatar.cc/48?img=5" alt=""/><img src="https://i.pravatar.cc/48?img=20" alt=""/><img src="https://i.pravatar.cc/48?img=35" alt=""/></div>
+            </div>
+            <div class="aci"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> There are many variations of solve</div>
+            <div class="afo">
+                <a href="#" class="bto lg"><span class="barr">&#187;</span> Explore More</a>
+                <div class="acl">
+                    <div class="cci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.29 6.29l1.42-1.42a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+                    <div><small>Call Any Time</small><a href="tel:+612345678990">+61 2345 678 990</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-section" id="stats">
+    <div class="stats-container">
+        <div class="stat-circle"><div class="stat-icon"><i class="fas fa-child"></i></div><div class="stat-number">260<span>+</span></div><div class="stat-label">Total Happy Children</div></div>
+        <div class="stat-circle"><div class="stat-icon"><i class="fas fa-hands-helping"></i></div><div class="stat-number">110<span>+</span></div><div class="stat-label">Total Our Volunteer</div></div>
+        <div class="stat-circle"><div class="stat-icon"><i class="fas fa-gift"></i></div><div class="stat-number">190<span>+</span></div><div class="stat-label">Our Products &amp; Gifts</div></div>
+        <div class="stat-circle"><div class="stat-icon"><i class="fas fa-globe-americas"></i></div><div class="stat-number">560<span>+</span></div><div class="stat-label">Worldwide Donor</div></div>
+    </div>
+</section>
+
+<div class="section-separator"></div>
+
+<!-- EVENT SCHEDULE -->
+<section class="event-schedule-section" id="event">
+    <div class="schedule-header">
+        <div class="header-content"><span class="subtitle">Our Organization History</span><h2>Charitics Information of Event Schedule</h2></div>
+        <a href="#" class="btn-donate-now"><i class="fas fa-angle-double-right"></i> Donate Now</a>
+    </div>
+    <div class="schedule-content">
+        <div class="schedule-image"><img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=600&h=500&fit=crop" alt="Volunteers"/></div>
+        <div class="schedule-text">
+            <h3>Where can I get some?</h3>
+            <p>Integer lobortis, velit quis facilisis pellentesque, massa quam pretium ligula, eget mattis arcu elit at nisi. Nullam nec enim at urna tempor fringilla.</p>
+            <ul class="feature-list">
+                <li>Suspendisse pulvinar orci vitae condimentum feugiat.</li>
+                <li>Curabitur cursus sapien eu ex cursus ultrices ac nec purus.</li>
+                <li>Duis vehicula elit ut placerat rutrum.</li>
+                <li>Nunc et felis non neque vehicula porttitor.</li>
+            </ul>
+            <p>Integer lobortis, velit quis facilisis pellentesque, massa quam pretium ligula, eget mattis arcu elit at nisi.</p>
+        </div>
+    </div>
+</section>
+
+<!-- TABS -->
+<section class="tabs-section">
+    <div class="tabs-container">
+        <div class="tab-item active" data-tab="mission"><h3>Our Mission</h3></div>
+        <div class="tab-item" data-tab="vision"><h3>Our Vision</h3></div>
+        <div class="tab-item" data-tab="history"><h3>Our History</h3></div>
+    </div>
+    <div class="tab-content">
+        <div class="content-panel active" id="mission"><h3>Our Mission</h3><p>We are dedicated to making a positive impact in the world by providing essential resources and support to those in need. Our mission is to create sustainable change through community-driven initiatives.</p></div>
+        <div class="content-panel" id="vision"><h3>Our Vision</h3><p>We envision a world where every child has access to education, healthcare, and opportunities to thrive. Our vision is to build a global community of supporters who work together to eliminate poverty.</p></div>
+        <div class="content-panel" id="history"><h3>Our History</h3><p>Founded in 2010, Charitics began with a simple goal: to help children in need. What started as a small local initiative has grown into an international organization serving communities across the globe.</p></div>
+    </div>
+</section>
+
+<div class="section-separator"></div>
+
+<!-- TEAM -->
+<section class="tem sec" id="team">
+    <div class="ctr">
+        <div class="teh"><div><p class="sub">Our Team</p><h2 class="ttl">Skilled Legal Professionals Dedicated to You</h2></div><a href="#" class="bto lg"><span class="barr">&#187;</span> Join With us</a></div>
+        <div class="teg">
+            <div class="tcd" onclick="activateCard(this)"><div class="tci"><img src="https://charitics.temptics.com/assets/img/member-1.jpg" alt=""/><div class="tcs"><a href="#">f</a><a href="#">X</a><a href="#">in</a><a href="#">&#9654;</a></div></div><div class="tcb"><h4>John Doe</h4><span>Attorney</span></div></div>
+            <div class="tcd" onclick="activateCard(this)"><div class="tci"><img src="https://charitics.temptics.com/assets/img/member-2.jpg" alt=""/><div class="tcs"><a href="#">f</a><a href="#">X</a><a href="#">in</a><a href="#">&#9654;</a></div></div><div class="tcb"><h4>Jane Smith</h4><span>Attorney</span></div></div>
+            <div class="tcd" onclick="activateCard(this)"><div class="tci"><img src="https://charitics.temptics.com/assets/img/member-3.jpg" alt=""/><div class="tcs"><a href="#">f</a><a href="#">X</a><a href="#">in</a><a href="#">&#9654;</a></div></div><div class="tcb"><h4>Mike Ross</h4><span>Attorney</span></div></div>
+            <div class="tcd" onclick="activateCard(this)"><div class="tci"><img src="https://charitics.temptics.com/assets/img/member-4.jpg" alt=""/><div class="tcs"><a href="#">f</a><a href="#">X</a><a href="#">in</a><a href="#">&#9654;</a></div></div><div class="tcb"><h4>Sara Lee</h4><span>Attorney</span></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- DONATION CTA -->
+<section class="donation-cta-section">
+    <div class="donation-cta-bg"><img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1600&h=600&fit=crop" alt="Children"/></div>
+    <div class="donation-cta-content">
+        <span class="cta-subtitle"><i class="fas fa-heart"></i> Start Donating Poor People</span>
+        <h2>Children Need Your Help By Donating Today</h2>
+        <a href="#" class="btn-get-quote"><i class="fas fa-angle-double-right"></i> Get A Quote</a>
+    </div>
+</section>
+
+<div class="section-separator"></div>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="testimonials">
+    <div class="ctr">
+        <div class="testimonials-header">
+            <div class="testimonials-title"><span class="sub">Start donating poor people</span><h2>What People Say About us</h2></div>
+            <a href="#" class="btn-all-testimonials"><i class="fas fa-angle-double-right"></i> All Testimonials</a>
+        </div>
+        <div class="testimonials-content">
+            <div class="testimonials-rating">
+                <div class="rating-number">4.9</div>
+                <div class="rating-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+                <div class="rating-text">5 Star Rating</div>
+                <p class="rating-description">Sed ullamcorper tristique nisl at pharetra turpis accumsan et etiam eu sollicitudin eros.</p>
+                <div class="rating-avatars"><img src="https://i.pravatar.cc/60?img=11" alt=""/><img src="https://i.pravatar.cc/60?img=5" alt=""/><img src="https://i.pravatar.cc/60?img=9" alt=""/><img src="https://i.pravatar.cc/60?img=12" alt=""/></div>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-quote-icon"><i class="fas fa-quote-right"></i></div>
+                <div class="testimonial-slide active">
+                    <p class="testimonial-text">"Climb it see the world, not so the world can see you. This is due to their excellent service. Plan upon yet way cold spot its week. Almost do am or limits hearts."</p>
+                    <div class="testimonial-author"><img src="https://i.pravatar.cc/80?img=11" alt=""/><div class="author-info"><h4>Esther Howard</h4><span>Web Designer</span></div></div>
+                </div>
+                <div class="testimonial-slide">
+                    <p class="testimonial-text">"This organization has changed my life completely. The dedication and commitment of the team is unmatched. They truly care about making a difference."</p>
+                    <div class="testimonial-author"><img src="https://i.pravatar.cc/80?img=5" alt=""/><div class="author-info"><h4>Michael Chen</h4><span>Business Owner</span></div></div>
+                </div>
+                <div class="testimonial-slide">
+                    <p class="testimonial-text">"I've been volunteering with Charitics for 3 years now. Seeing the impact we make on children's lives is truly rewarding and fulfilling."</p>
+                    <div class="testimonial-author"><img src="https://i.pravatar.cc/80?img=9" alt=""/><div class="author-info"><h4>Sarah Johnson</h4><span>Volunteer</span></div></div>
+                </div>
+                <div class="testimonial-navigation">
+                    <button class="nav-btn" onclick="changeTestiSlide(-1)"><i class="fas fa-arrow-left"></i></button>
+                    <button class="nav-btn" onclick="changeTestiSlide(1)"><i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER TOP BAR -->
+<div class="footer-top-bar" id="contact">
+    <div class="ctr">
+        <div class="footer-contact-grid">
+            <div class="footer-contact-item"><div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div><div class="contact-info"><span class="contact-label">Address</span><span class="contact-value">4648 Rocky Road Philadelphia PA, 1920</span></div></div>
+            <div class="footer-contact-item"><div class="contact-icon"><i class="fas fa-envelope"></i></div><div class="contact-info"><span class="contact-label">Send Email</span><span class="contact-value"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="deb7b0b8b19ebba6bfb3aeb2bbf0bdb1b3">[email&#160;protected]</a></span></div></div>
+            <div class="footer-contact-item"><div class="contact-icon"><i class="fas fa-phone-alt"></i></div><div class="contact-info"><span class="contact-label">Call Emergency</span><span class="contact-value">+88 0123 654 99</span></div></div>
+        </div>
+    </div>
+</div>
+
+<!-- MAIN FOOTER -->
+<footer class="main-footer">
+    <div class="ctr">
+        <div class="footer-grid">
+            <div class="footer-column"><div class="footer-logo"><i class="fas fa-heart"></i><span>Charitics</span></div><p class="footer-description">Phasellus ultricies aliquam volutpat ullamcorper laoreet neque, a lacinia curabitur lacinia mollis</p><div class="footer-social"><a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a><a href="#" class="social-link"><i class="fab fa-twitter"></i></a><a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a><a href="#" class="social-link"><i class="fab fa-youtube"></i></a></div></div>
+            <div class="footer-column"><h3 class="footer-title">Quick Links</h3><ul class="footer-links"><li><a href="#about"><i class="fas fa-angle-double-right"></i> About Us</a></li><li><a href="#"><i class="fas fa-angle-double-right"></i> Our Services</a></li><li><a href="#"><i class="fas fa-angle-double-right"></i> Our Blogs</a></li><li><a href="#"><i class="fas fa-angle-double-right"></i> FAQ'S</a></li><li><a href="#contact"><i class="fas fa-angle-double-right"></i> Contact Us</a></li></ul></div>
+            <div class="footer-column"><h3 class="footer-title">Recent Posts</h3><div class="footer-posts"><div class="footer-post"><img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=100&h=80&fit=crop" alt=""/><div class="post-content"><span class="post-date"><i class="far fa-calendar"></i> May 12, 2025</span><h4>There are many variations of passages of</h4></div></div><div class="footer-post"><img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=100&h=80&fit=crop" alt=""/><div class="post-content"><span class="post-date"><i class="far fa-calendar"></i> May 12, 2025</span><h4>There are many variations of passages of</h4></div></div></div></div>
+            <div class="footer-column"><h3 class="footer-title">Contact Us</h3><div class="footer-contact-info"><div class="contact-detail"><i class="fas fa-envelope"></i><span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="2d44434b426d48554c405d4148034e4240">[email&#160;protected]</a></span></div><div class="contact-detail"><i class="fas fa-phone-alt"></i><span>123-456-7890</span></div></div><form class="newsletter-form"><input type="email" placeholder="Your Email Address" required/><button type="submit"><i class="fas fa-arrow-right"></i></button></form><div class="privacy-checkbox"><input type="checkbox" id="privacy"/><label for="privacy">I agree with the <a href="#">Privacy Policy</a></label></div></div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <div class="ctr"><div class="footer-bottom-content"><p>&copy; 2026 Charitics. All rights reserved</p><div class="footer-bottom-links"><a href="#">Terms &amp; Conditions</a><a href="#">Privacy Policy</a></div></div></div>
+    </div>
+</footer>
+
+
+<script src="script.js"></script>    <!-- JS commun -->
+<script src="about.js"></script>     <!-- JS spécifique About -->
+</body>
+</html>
